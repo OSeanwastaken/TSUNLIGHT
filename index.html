@@ -3,51 +3,128 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>TSUNLIGHT</title>
+  <title>TSUNLIGHT — oseann</title>
+  <meta name="description" content="TSUNLIGHT, the debut album by oseann.">
+  <meta name="theme-color" content="#020605">
 
-  <!-- Add this once you create style.css -->
-  <!-- <link rel="stylesheet" href="style.css"> -->
+  <!-- Link previews (Discord, Twitter, etc.). Replace the URL with your real site address. -->
+  <meta property="og:title" content="TSUNLIGHT — oseann">
+  <meta property="og:description" content="The debut album by oseann.">
+  <meta property="og:image" content="images/cover.jpg">
+  <meta property="og:type" content="music.album">
+
+  <link rel="icon" href="images/cover-small.jpg">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a class="skip" href="#tracklist">Skip to tracklist</a>
 
-  <header>
-    OSean
-    <h1></h1>
+  <!-- ===== HERO ===== -->
+  <header class="hero">
+    <div class="hero__inner">
+
+      <figure class="cover">
+        <img
+          src="images/cover.jpg"
+          width="1200" height="1200"
+          alt="Album cover: a glitched, green-toned digital portrait of a face, overlaid with text about the colour green and the words 'dissassociating? am i?' in mirrored type.">
+      </figure>
+
+      <div class="hero__text">
+        <p class="eyebrow">debut album</p>
+
+        <h1 class="glitch" data-text="TSUNLIGHT">TSUNLIGHT</h1>
+
+        <p class="artist">oseann</p>
+
+        <p class="blurb">
+          Thirteen tracks of bright, noisy, half-dissolved electronic music.
+          Atmospheric, glitchy, a little lonely, and very green.
+        </p>
+
+        <p class="release">
+          <span class="dot" aria-hidden="true"></span>
+          Release date: <strong>coming soon</strong>
+        </p>
+
+        <div class="buttons">
+          <a class="btn btn--primary" href="https://oseann.bandcamp.com/" target="_blank" rel="noopener">Listen on Bandcamp</a>
+          <a class="btn" href="#tracklist">Tracklist</a>
+        </div>
+      </div>
+
+    </div>
   </header>
 
   <main>
 
-    <section id="cover">
-      <!-- Cover art: <img src="images/cover.jpg" alt="describe the cover"> -->
-    </section>
+    <!-- ===== TRACKLIST ===== -->
+    <section id="tracklist" class="section">
+      <h2 class="section__title"><span aria-hidden="true">//</span> Tracklist</h2>
 
-    <section id="tracklist">
-      <h2>Tracklist</h2>
-      <ol>
-        <li></li>
+      <ol class="tracks">
+        <li>sun has set down</li>
+        <li>DEFECT <span class="feat">feat. Chill_Lime</span></li>
+        <li>Antarcticite</li>
+        <li>No Internet Connection</li>
+        <li>Overthinker</li>
+        <li>After Hours <span class="feat">feat. Iou</span></li>
+        <li>Traverse</li>
+        <li>Riddim (unnamed)</li>
+        <li>Thinking of Cute Things</li>
+        <li>in secure</li>
+        <li>parasocial</li>
+        <li>I got told to get back inside</li>
+        <li>RUBIKS//cube</li>
       </ol>
     </section>
 
-    <section id="listen">
-      <h2>Listen</h2>
-      <!-- Paste the Bandcamp or YouTube embed code here -->
+    <!-- ===== LISTEN ===== -->
+    <section id="listen" class="section">
+      <h2 class="section__title"><span aria-hidden="true">//</span> Listen</h2>
+
+      <div class="player">
+        <!--
+          To add a player:
+          1. On Bandcamp, open the album page and click Share / Embed, then Embed this album.
+          2. Pick a style and copy the <iframe> code it gives you.
+          3. Delete the .player__placeholder block below and paste the iframe in its place.
+        -->
+        <div class="player__placeholder">
+          <p>player loading soon</p>
+          <p class="muted">Until then, stream everything on Bandcamp.</p>
+          <a class="btn btn--primary" href="https://oseann.bandcamp.com/" target="_blank" rel="noopener">Open Bandcamp</a>
+        </div>
+      </div>
     </section>
 
-    <section id="links">
-      <h2>Links</h2>
-      <!-- <a href="https://...">Bandcamp</a> -->
+    <!-- ===== LINKS ===== -->
+    <section id="links" class="section">
+      <h2 class="section__title"><span aria-hidden="true">//</span> Links</h2>
+
+      <ul class="links">
+        <li><a href="https://oseann.bandcamp.com/" target="_blank" rel="noopener">Bandcamp</a></li>
+        <!-- Add more like this:
+        <li><a href="https://..." target="_blank" rel="noopener">YouTube</a></li>
+        -->
+      </ul>
     </section>
 
-    <section id="credits">
-      <h2>Credits</h2>
-      <!-- Collaborators, mastering, artwork -->
+    <!-- ===== CREDITS ===== -->
+    <section id="credits" class="section">
+      <h2 class="section__title"><span aria-hidden="true">//</span> Credits</h2>
+
+      <dl class="credits">
+        <div><dt>Music &amp; production</dt><dd>oseann</dd></div>
+        <div><dt>Featuring</dt><dd>Chill_Lime on “DEFECT”</dd><dd>Iou on “After Hours”</dd></div>
+        <!-- Add more: mastering, cover art, music videos, special thanks -->
+      </dl>
     </section>
 
   </main>
 
-  <footer>
-    <!-- Contact, copyright line, e.g. © 2026 Your Name -->
+  <footer class="footer">
+    <p>&copy; 2026 oseann. All rights reserved.</p>
   </footer>
-
 </body>
 </html>
